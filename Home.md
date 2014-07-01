@@ -24,5 +24,5 @@ $ micca-otu-denovo pre/sample1.fastq pre/sample2.fastq -s 0.97 -c -t rdp -o otus
 
 **micca-phylogeny** - Multiple alignment and phylogenetic tree
 ```sh
-micca-phylogeny otus/representatives.fasta --alignment=denovo_muscle -o phylo
+$ micca-phylogeny otus/representatives.fasta --alignment=denovo_muscle -o phylo
 ```
