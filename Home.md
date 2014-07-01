@@ -9,8 +9,8 @@
 * denovo and template multiple sequence alignment (MSA)
 * phylogenetic tree reconstruction
 
-[Download](https://github.com/compmetagen/micca/releases)
-[Documentation](https://compmetagen.github.io/micca/docs/current)
+* [Download](https://github.com/compmetagen/micca/releases)
+* [Documentation](https://compmetagen.github.io/micca/docs/current)
 
 ## Quick Start
 **micca-preproc** - Primers trimming both in the 5' and 3', quality filtering, length-thresholding:
