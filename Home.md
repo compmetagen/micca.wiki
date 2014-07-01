@@ -9,6 +9,7 @@
 * denovo and template multiple sequence alignment (MSA)
 * phylogenetic tree reconstruction
 
+## Resources
 * [Download](https://github.com/compmetagen/micca/releases)
 * [Documentation](https://compmetagen.github.io/micca/docs/current)
 
