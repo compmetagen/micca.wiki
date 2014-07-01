@@ -3,9 +3,9 @@
 `micca` is a open-source pipeline that exploits several tools able to filter, cluster sample reads and annotate the identified **Operational Taxonomic Units** (OTUs) against a reference database. It can be used with any kind of reads obtained by different sequences as **Roche 454** or **Illumuna**. `micca` is composed by several executable Python scripts and wraps lots of external applications. Main features:
 * supports gapped alignment and IUPAC codes for primer trimming
 * quality filtering with sliding windows
-* denovo and reference-based clustering (Greengenes, Silva and UNITE databases are supported)
+* denovo and reference-based clustering (Greengenes, Silva and UNITE QIIME-formatted databases are supported)
 * denovo chimera filtering
-* taxonomy assignment with RDP classifier and BLAST+ (Greengenes, Silva and UNITE databases are supported)
+* taxonomy assignment with RDP classifier and BLAST+ (Greengenes, Silva and UNITE QIIME-formatted databases are supported)
 * denovo and template multiple sequence alignment (MSA)
 * phylogenetic tree reconstruction
 
